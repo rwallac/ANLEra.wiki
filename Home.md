@@ -1,1 +1,1 @@
-ANLEra, A New Land Era is an add-on that adds and expands the A New Land macros to other multiplayer scenarios
+ANLEra, or A New Land Era is an add-on that adds and expands the A New Land macros to other multiplayer scenarios
